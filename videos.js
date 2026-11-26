@@ -63,7 +63,6 @@ const VIDEOS = [
 2:29 | 動詞 | | aufnehmen | 接收、錄取、收留 | Er wurde an der Universität aufgenommen.
 2:37 | 副詞 | | schließlich | 最終、終於、最後 | Er ist schließlich angekommen.
 2:45 | 慣用語 | | mit Blick auf + AKK | 考慮到、鑑於、針對（這裡為抽象引申用法）;Blick 眼 ,引申為「著眼於。。。」 | Die Firma ist mit Blick auf die aktuellen Zahlen optimitish. 
-
 `
   }
 ];
